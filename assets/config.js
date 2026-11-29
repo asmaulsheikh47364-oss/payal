@@ -1,12 +1,12 @@
 /* Payal website settings. Prices and offer names live here for now; the server (next step) will take them over. */
 window.PAYAL = {
   apkUrl: "https://payalapp.in/download/payal.apk",
-  apkVersion: "1.0.70",
-  apkBuild: 174,
+  apkVersion: "1.0.71",
+  apkBuild: 175,
   /* the version people see on the site (apkVersion and apkBuild stay as they are; the app reads apkBuild) */
-  apkVersionName: "1.0.70",
+  apkVersionName: "1.0.71",
   apkSize: "30 MB",
-  apkSha256: "2fa7f98209185c001e18d88233353b8fe4e1cae99c9acb861137ed1d8ce31267",
+  apkSha256: "cf4717b0e8ae645a821a3e356894068ed225446d9fd616f3c006da0a81554195",
   whatsapp: "",
   email: "asmaulsheikh47364@gmail.com",
   paymentsLive: false,
