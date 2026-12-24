@@ -10,7 +10,7 @@ window.PAYAL = {
   whatsapp: "",
   email: "asmaulsheikh47364@gmail.com",
   /* Ads: paste the AdSense publisher ID here, like "ca-pub-1234567890123456". Empty = no ads at all, nothing loads. */
-  adsensePub: "",
+  adsensePub: "ca-pub-1603174412865228",
   /* slot IDs from AdSense (ad units). Empty = Auto ads style fallback is not used; that slot stays hidden. */
   adSlots: { "home-1": "", "home-2": "", "help-1": "" },
   paymentsLive: false,

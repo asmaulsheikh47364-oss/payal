@@ -21,6 +21,8 @@
     used.push(ins);
   });
   if (!used.length) return;
+  var have = document.querySelector('script[src*="adsbygoogle.js"]');
+  if (have) { used.forEach(function () { try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {} }); return; }
   var s = document.createElement("script");
   s.async = true;
   s.crossOrigin = "anonymous";
