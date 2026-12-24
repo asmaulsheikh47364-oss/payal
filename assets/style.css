@@ -547,3 +547,9 @@ body{border-top:3px solid transparent;border-image:linear-gradient(90deg,#9fb4ff
 
 /* smooth scrolling: looping decorations pause while the page moves */
 .scrolling *,.scrolling *:before,.scrolling *:after{animation-play-state:paused!important}
+
+/* ads: boxes stay hidden until an ad is set up in config.js */
+.adwrap{max-width:900px;margin:28px auto;padding:0 16px}
+.adwrap[hidden]{display:none}
+.adlabel{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;text-align:center}
+.adbox{min-height:100px;overflow:hidden;border-radius:14px}

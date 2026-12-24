@@ -9,6 +9,10 @@ window.PAYAL = {
   apkSha256: "cf4717b0e8ae645a821a3e356894068ed225446d9fd616f3c006da0a81554195",
   whatsapp: "",
   email: "asmaulsheikh47364@gmail.com",
+  /* Ads: paste the AdSense publisher ID here, like "ca-pub-1234567890123456". Empty = no ads at all, nothing loads. */
+  adsensePub: "",
+  /* slot IDs from AdSense (ad units). Empty = Auto ads style fallback is not used; that slot stays hidden. */
+  adSlots: { "home-1": "", "home-2": "", "help-1": "" },
   paymentsLive: false,
   /* Offer countdown: change this date to end the offer sooner or later. Empty string hides every countdown.
      When the offer ends, the server itself switches the price to mrp at the same moment (cron job "payal-offer-end"),
