@@ -1,0 +1,30 @@
+ASMAUL KA APNA LOGO - SAB KUCH EK JAGAH (27 Dec 2026)
+
+1. Kya chuna gaya
+- Ghoomte hue chaukor, ek ke andar ek, andar ki taraf chhote hote jate hain. Rang sunehra se narangi se gehra lal.
+- Pehle 10 sade logo bane (pehla set), phir 10 behtar (doosra set). Unme se pehle set ka number 7 pasand aaya.
+- Uska pakka roop banaya: kinare gol, ek jaisi motai, har chaukor mein halka rang bhara.
+- Chalta roop: andar ki taraf kheenchti sureng, bina ruke chalti hai. Shuru aur ant bina jod ke milte hain.
+- Pasand kiya hua: logo_fullhd.mp4 (1080 x 1080, 60 frame har second, 6 second).
+- Usne kaha pehle wala chhota video "phata phata" tha (512 px, 24 fps, gif ke rang toote). Isliye saaf roop banaya.
+
+2. Fail (is folder mein)
+- logo_fullhd.mp4, logo_4k.mp4 (2160 x 2160), logo_khali_pichhe.webm (bina pichhe ke rang, website ke liye), mera_logo_4k.png (4096 x 4096), static.svg
+- gen.py: rang aur chaal ki sari baatein. hq.py: saaf frame banata hai (rsvg-convert aur ffmpeg chahiye).
+
+3. Aage ka kaam (abhi nahin banaya, website par kuch nahin badla)
+a) Loading parda: har page par, aur har tap par jab agla page khul raha ho, beech mein badi (poori screen nahin) ghoomti logo.
+   Maksad: dheemi internet par dikhe ki page load ho raha hai, aur tap lagne ka saboot mile (ghoome = tap laga, na ghoome = tap nahin laga).
+   Dhyan rakhna:
+   - Video nahin, bahut halka SVG/CSS animation (kuch kilobyte), page ke andar hi likha.
+   - Jaan-boojhkar roka nahin jayega. Page taiyar hote hi parda hatega (AdSense niyam: tay samay tak rokna theek nahin).
+   - Tez page par jhatka na ho: tap par pehle halka dhundhla, phir page ruke to hi logo ubhare.
+   - Sirf website ke andar ke link par. Bahar ke link, APK download, mailto/tel par nahin.
+   - Peechhe ka button (pageshow) par atka na rahe. Kuch second baad bhi page na aaye to parda hate aur chhota sandesh dikhe.
+   - Kam harkat chahne wale logon ke liye (prefers-reduced-motion) halka roop.
+b) Mausam / tyohar ke roop: wahi chaal, rang badlenge (sardi barf-neela, garmi peela-narangi, Eid/Bakrid hara-sunehra, puja kesariya-lal), chahe to beech mein chhota nishan. Tarikh config mein, tarikh aate hi apne aap badle. Eid/Bakrid ki tarikh har saal chaand ke hisab se alag, har saal dekhni hogi.
+c) AdSense ki jaanch (24 Dec se shuru, 4 hafte tak) poori hone tak website mein kuch nahin badalna (uska kehna). Jaanch ka natija 21 Jan 2027 tak aa sakta hai.
+
+4. Niyam
+- Sirf "haan, banao" kehne par banayenge. Pehle alag shakha (branch) mein, use dikhakar. Bina kehe main shakha mein kuch nahin.
+- Logo hamesha uska apna rahe. Pakka nahin kaha ja sakta ki aisa nishan duniya mein kisi aur ke paas nahin.
